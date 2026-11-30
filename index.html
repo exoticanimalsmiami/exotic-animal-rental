@@ -5,229 +5,379 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Exotic Animals Miami | Articles & Guides</title>
-<meta name="description" content="Explore articles about exotic animal experiences, animal rentals, private events and wildlife education in Miami.">
+<title>Exotic Animals Miami Information & Access Guide</title>
+<meta name="description" content="Find information about Exotic Animals Miami, exotic animal rentals, private animal experiences, events and wildlife services.">
 
 <style>
-*{box-sizing:border-box}
-body{
- margin:0;
- font-family:Arial,sans-serif;
- color:#242424;
- background:#fff;
+* {
+  box-sizing: border-box;
 }
-header{
- padding:22px 7%;
- border-bottom:1px solid #eee;
- display:flex;
- justify-content:space-between;
- align-items:center;
- flex-wrap:wrap;
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #1e293b;
+  color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
 }
-.logo{font-size:23px;font-weight:bold;color:#173e30}
-nav a{
- margin-left:22px;
- text-decoration:none;
- color:#333;
- font-size:15px;
+
+.container {
+  width: 90%;
+  max-width: 1065px;
+  margin: 0 auto;
+  padding: 18px 0 30px;
 }
-.hero{padding:65px 7% 45px}
-.hero h1{font-size:48px;margin:0 0 15px}
-.hero p{color:#666;max-width:650px;line-height:1.7}
-.container{
- display:grid;
- grid-template-columns:250px 1fr;
- gap:48px;
- padding:35px 7%;
+
+.hero {
+  text-align: center;
 }
-.sidebar h3{
- font-size:14px;
- color:#777;
- border-top:1px solid #ddd;
- padding-top:18px;
+
+.badge {
+  display: inline-block;
+  background: #065f46;
+  color: #34d399;
+  padding: 8px 15px;
+  border-radius: 25px;
+  font-size: 13px;
+  font-weight: bold;
 }
-.sidebar label{
- display:block;
- margin:20px 0;
- color:#555;
- cursor:pointer;
+
+h1 {
+  font-size: 30px;
+  margin: 20px 0 14px;
+  color: #ffffff;
 }
-.sidebar input{margin-right:10px}
-.articles{
- display:grid;
- grid-template-columns:repeat(2,minmax(0,1fr));
- gap:40px 30px;
+
+.subtitle {
+  color: #93c5fd;
+  font-size: 16px;
+  line-height: 1.7;
+  margin-bottom: 25px;
 }
-.article-card{min-width:0}
-.article-card img{
- width:100%;
- height:220px;
- object-fit:cover;
- border-radius:8px;
+
+.info-box {
+  background: #0f172a;
+  border: 1px dashed #475569;
+  border-radius: 11px;
+  text-align: center;
+  padding: 20px;
+  margin: 24px 0 26px;
 }
-.article-card h2{
- font-size:21px;
- line-height:1.4;
- margin:20px 0 10px;
+
+.info-label {
+  color: #93c5fd;
+  font-size: 13px;
+  margin-bottom: 11px;
 }
-.article-card p{
- color:#666;
- font-size:15px;
- line-height:1.7;
+
+.info-box h2 {
+  color: #22d3ee;
+  font-size: 19px;
+  margin: 0;
 }
-.article-card a{
- color:#173e30;
- font-weight:bold;
- text-decoration:none;
+
+.visit-button {
+  display: block;
+  width: 100%;
+  padding: 17px;
+  background: #2861e8;
+  color: #ffffff;
+  text-align: center;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 8px;
+  margin: 25px 0 28px;
+  transition: 0.3s;
 }
-.category{
- color:#398064!important;
- font-size:12px!important;
- font-weight:bold;
- text-transform:uppercase;
+
+.visit-button:hover {
+  background: #1d4ed8;
 }
-.article-content{
- padding:45px 7%;
- border-top:1px solid #eee;
- line-height:1.8;
+
+.divider {
+  border: none;
+  border-top: 1px solid #334155;
+  margin: 25px 0 23px;
 }
-.article-content h2{font-size:28px}
-footer{
- background:#173e30;
- color:white;
- padding:30px 7%;
- margin-top:40px;
+
+.section-title {
+  font-size: 17px;
+  margin-bottom: 22px;
+  color: #ffffff;
 }
-@media(max-width:750px){
- .container{grid-template-columns:1fr}
- .articles{grid-template-columns:1fr}
- .hero h1{font-size:35px}
- nav{margin-top:15px}
- nav a{margin:0 12px 0 0}
+
+.faq-item {
+  margin-bottom: 19px;
+}
+
+.question {
+  color: #22d3ee;
+  font-weight: bold;
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+
+.answer {
+  color: #93c5fd;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.contact-box {
+  background: #0f172a;
+  border: 1px dashed #475569;
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 28px;
+}
+
+.contact-box h2 {
+  color: #22d3ee;
+  font-size: 19px;
+}
+
+.contact-box p {
+  color: #93c5fd;
+  line-height: 1.8;
+}
+
+.contact-box a {
+  color: #22d3ee;
+  text-decoration: none;
+}
+
+footer {
+  border-top: 1px solid #334155;
+  text-align: center;
+  color: #94a3b8;
+  padding: 22px 10px;
+  margin-top: 30px;
+  font-size: 13px;
+}
+
+@media(max-width:600px) {
+  .container {
+    width: 90%;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  .subtitle {
+    font-size: 14px;
+  }
+
+  .info-box h2 {
+    font-size: 17px;
+  }
 }
 </style>
 </head>
 
 <body>
 
-<header>
- <div class="logo">Exotic Animals Miami</div>
- <nav>
-  <a href="#">Home</a>
-  <a href="#articles">Articles</a>
-  <a href="#about">About</a>
-  <a href="#contact">Contact</a>
- </nav>
-</header>
+<div class="container">
 
-<section class="hero">
- <h1>Articles</h1>
- <p>
- Explore helpful guides, educational articles and information
- about exotic animal experiences, private events and wildlife.
- </p>
-</section>
+  <header class="hero">
 
-<div class="container" id="articles">
+    <span class="badge">
+      ✓ Exotic Animals Miami Information Portal
+    </span>
 
-<aside class="sidebar">
- <h3>TOPIC</h3>
+    <h1>
+      Exotic Animals Miami Information & Access Guide
+    </h1>
 
- <label><input type="checkbox" value="experiences" class="filter"> Animal Experiences</label>
- <label><input type="checkbox" value="rentals" class="filter"> Animal Rentals</label>
- <label><input type="checkbox" value="events" class="filter"> Private Events</label>
- <label><input type="checkbox" value="education" class="filter"> Wildlife Education</label>
+    <p class="subtitle">
+      Find useful information about Exotic Animals Miami,
+      exotic animal rentals, private animal experiences,
+      wildlife resources, and frequently asked questions.
+      <br>
+      Always verify official website addresses before sharing personal information.
+    </p>
 
- <button onclick="clearFilters()">Clear all</button>
-</aside>
+  </header>
 
-<main class="articles">
+  <section class="info-box">
 
-<div class="article-card" data-category="experiences">
- <img src="https://images.unsplash.com/photo-1549366021-9f761d450615" alt="Elephant wildlife">
- <p class="category">Animal Experiences</p>
- <h2>Exploring Exotic Animal Experiences in Miami</h2>
- <p>Learn about animal encounters, educational experiences and important considerations when planning a visit.</p>
- <a href="#article1">Read Article →</a>
+    <div class="info-label">
+      WEBSITE INFORMATION
+    </div>
+
+    <h2>
+      Exotic Animals Miami Official Website Guide
+    </h2>
+
+  </section>
+
+  <a class="visit-button"
+     href="https://exoticanimalsmiami.com/"
+     target="_blank"
+     rel="noopener noreferrer">
+    Visit Exotic Animals Miami Official Website
+  </a>
+
+  <hr class="divider">
+
+  <section>
+
+    <h2 class="section-title">
+      Frequently Asked Questions (FAQ)
+    </h2>
+
+    <div class="faq-item">
+      <div class="question">
+        Q: What is Exotic Animals Miami?
+      </div>
+      <p class="answer">
+        A: Exotic Animals Miami provides professionally managed
+        exotic animal experiences for private parties, events,
+        productions, photography and educational programs.
+      </p>
+    </div>
+
+    <div class="faq-item">
+      <div class="question">
+        Q: Where can I find exotic animal rentals in Miami?
+      </div>
+      <p class="answer">
+        A: Visit the official Exotic Animals Miami website to
+        explore available animal experiences, service information
+        and booking options.
+      </p>
+    </div>
+
+    <div class="faq-item">
+      <div class="question">
+        Q: What animals are available for private events?
+      </div>
+      <p class="answer">
+        A: Animal requests may include lemurs, exotic birds,
+        camels, zebras, reptiles and other specialty animals.
+        Availability depends on the event and individual arrangements.
+      </p>
+    </div>
+
+    <div class="faq-item">
+      <div class="question">
+        Q: Can I book exotic animals for birthday parties?
+      </div>
+      <p class="answer">
+        A: You can enquire about professionally managed animal
+        experiences for birthdays, family celebrations,
+        private parties and special occasions.
+      </p>
+    </div>
+
+    <div class="faq-item">
+      <div class="question">
+        Q: Does Exotic Animals Miami provide corporate event services?
+      </div>
+      <p class="answer">
+        A: Animal experiences can be explored for corporate events,
+        brand activations, product launches, hospitality events
+        and professional productions.
+      </p>
+    </div>
+
+    <div class="faq-item">
+      <div class="question">
+        Q: Can I arrange animals for photography and film productions?
+      </div>
+      <p class="answer">
+        A: You can enquire about animal appearances for
+        photography, commercials, music videos, television
+        and other professional productions.
+      </p>
+    </div>
+
+    <div class="faq-item">
+      <div class="question">
+        Q: Does Exotic Animals Miami serve areas outside Miami?
+      </div>
+      <p class="answer">
+        A: The business serves South Florida and can evaluate
+        requests in other locations depending on the animal,
+        schedule and transportation requirements.
+      </p>
+    </div>
+
+    <div class="faq-item">
+      <div class="question">
+        Q: How can I contact Exotic Animals Miami?
+      </div>
+      <p class="answer">
+        A: Contact the team by phone at 786-891-5777 or
+        email events@exoticanimalsmiami.com for enquiries
+        and booking information.
+      </p>
+    </div>
+
+    <div class="faq-item">
+      <div class="question">
+        Q: How can I check animal availability and pricing?
+      </div>
+      <p class="answer">
+        A: Visit the official website and submit your event
+        details to discuss available experiences, pricing
+        and arrangements.
+      </p>
+    </div>
+
+    <div class="faq-item">
+      <div class="question">
+        Q: Are animal experiences subject to safety requirements?
+      </div>
+      <p class="answer">
+        A: Yes. Animal species, professional handling,
+        venue conditions and applicable wildlife regulations
+        must be considered before confirming an experience.
+      </p>
+    </div>
+
+  </section>
+
+  <hr class="divider">
+
+  <section class="contact-box">
+
+    <h2>Exotic Animals Miami Contact Information</h2>
+
+    <p>
+      Website:
+      <a href="https://exoticanimalsmiami.com/">
+        https://exoticanimalsmiami.com/
+      </a>
+      <br>
+
+      Phone: 786-891-5777
+      <br>
+
+      Email:
+      <a href="mailto:events@exoticanimalsmiami.com">
+        events@exoticanimalsmiami.com
+      </a>
+      <br>
+
+      Location: Miami, Florida, USA
+    </p>
+
+    <a class="visit-button"
+       href="https://exoticanimalsmiami.com/"
+       target="_blank"
+       rel="noopener noreferrer">
+      Explore Official Website
+    </a>
+
+  </section>
+
+  <footer>
+    © 2026 Exotic Animals Miami. All Rights Reserved.
+  </footer>
+
 </div>
-
-<div class="article-card" data-category="rentals">
- <img src="https://images.unsplash.com/photo-1552728089-57bdde30beb3" alt="Colorful tropical bird">
- <p class="category">Animal Rentals</p>
- <h2>What to Know Before Booking Exotic Animal Rentals</h2>
- <p>Discover important questions about animal welfare, professional handling and event arrangements.</p>
- <a href="#article2">Read Article →</a>
-</div>
-
-<div class="article-card" data-category="events">
- <img src="https://images.unsplash.com/photo-1511497584788-876760111969" alt="Green natural environment">
- <p class="category">Private Events</p>
- <h2>Planning Unique Private Events in Miami</h2>
- <p>Explore planning considerations for private celebrations, photography sessions and special occasions.</p>
- <a href="#article3">Read Article →</a>
-</div>
-
-<div class="article-card" data-category="education">
- <img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d" alt="Lion wildlife">
- <p class="category">Wildlife Education</p>
- <h2>Why Wildlife Education and Animal Welfare Matter</h2>
- <p>Understand the importance of responsible animal care, education and appropriate handling practices.</p>
- <a href="#article4">Read Article →</a>
-</div>
-
-</main>
-</div>
-
-<section class="article-content" id="article1">
- <h2>Exploring Exotic Animal Experiences in Miami</h2>
- <p>Exotic animal experiences can offer opportunities to learn about different species and their natural behaviours. Before planning an experience, research the provider, animal welfare standards and professional supervision.</p>
-</section>
-
-<section class="article-content" id="article2">
- <h2>What to Know Before Booking Exotic Animal Rentals</h2>
- <p>Before arranging an animal rental, ask about permits, professional handlers, animal welfare practices, transportation and event requirements. Always confirm that the experience follows applicable local laws.</p>
-</section>
-
-<section class="article-content" id="article3">
- <h2>Planning Unique Private Events in Miami</h2>
- <p>When planning an event, consider the venue, guest safety, professional supervision and the needs of any animals involved. Contact the provider to discuss suitable arrangements.</p>
-</section>
-
-<section class="article-content" id="article4">
- <h2>Why Wildlife Education and Animal Welfare Matter</h2>
- <p>Wildlife education helps people understand animal behaviour, habitats and conservation. Responsible experiences should always put animal welfare and safety first.</p>
-</section>
-
-<footer id="about">
- <h3>Exotic Animals Miami</h3>
- <p>Information, educational resources and animal experience guides.</p>
- <p id="contact">Contact us through our official website for enquiries.</p>
- <p>© 2026 Exotic Animals Miami. All rights reserved.</p>
-</footer>
-
-<script>
-const filters=document.querySelectorAll('.filter');
-const cards=document.querySelectorAll('.article-card');
-
-function updateCards(){
- const selected=[...filters]
-  .filter(f=>f.checked).map(f=>f.value);
-
- cards.forEach(card=>{
-  card.style.display=
-   selected.length===0 ||
-   selected.includes(card.dataset.category)
-   ? 'block':'none';
- });
-}
-
-filters.forEach(f=>f.addEventListener('change',updateCards));
-
-function clearFilters(){
- filters.forEach(f=>f.checked=false);
- updateCards();
-}
-</script>
 
 </body>
 </html>
